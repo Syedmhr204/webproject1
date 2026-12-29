@@ -2,7 +2,7 @@
 
 ## Deploying on Vercel
 
-The static site and migrated Node.js API routes can run on Vercel. Legacy `.jsp` files still require a Java/JSP server and are excluded from the Vercel deployment.
+The static site and migrated Node.js API routes can run on Vercel. Legacy `.jsp` files still require a Java/JSP server; they are excluded from the Vercel deployment and direct `.jsp` requests return 404 rather than downloading the source file.
 
 1. Create a Supabase project and run [`schema.sql`](schema.sql) in its SQL editor.
 2. Add trainer rows to `public.trainers` before publishing trainer bookings.
