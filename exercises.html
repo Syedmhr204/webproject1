@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise Library | FitLife</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"><i class="fas fa-heartbeat"></i><span>FitLife</span></a>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="trainer.html" class="nav-link">Trainers</a>
+                <a href="Food%20Chart.html" class="nav-link">Food Chart</a>
+                <a href="exercises.html" class="nav-link active">Exercise</a>
+                <a href="profile.html" class="nav-link">Profile</a>
+                <a href="login.html" class="nav-link">Login</a>
+            </div>
+        </div>
+    </nav>
+    <main class="container">
+        <section class="section active">
+            <div class="section-header">
+                <h1>Exercise Library</h1>
+                <p>Browse exercises by muscle group and difficulty.</p>
+            </div>
+            <div class="exercise-filters">
+                <div class="filter-group">
+                    <i class="fas fa-filter"></i>
+                    <span>Category:</span>
+                    <div class="filter-buttons" id="exercise-categories"></div>
+                </div>
+                <div class="filter-group">
+                    <i class="fas fa-bullseye"></i>
+                    <span>Difficulty:</span>
+                    <div class="filter-buttons" id="exercise-difficulties"></div>
+                </div>
+            </div>
+            <div class="exercises-grid" id="exercises-grid"></div>
+        </section>
+    </main>
+    <script src="exercises.js"></script>
+</body>
+</html>
