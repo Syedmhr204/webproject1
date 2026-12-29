@@ -9,14 +9,16 @@
   <div class="auth-wrapper">
     <div class="auth-card">
       <h2>Register for FitLife</h2>
-      <form id="registerForm" action="userregister.jsp" method="post">
+      <form id="registerForm">
         <input type="email" id="regEmail" name="email" placeholder="Email" required />
-        <input type="password" id="regPassword" name="password" placeholder="Password" required />
+        <input type="password" id="regPassword" name="password" placeholder="Password" minlength="8" maxlength="200" required />
         <button type="submit">Register</button>
+        <p id="auth-message" role="status" aria-live="polite"></p>
         <p>Already have an account? <a href="login.html">Login here</a></p>
       </form>
     </div>
   </div>
 
 </body>
+<script src="auth.js"></script>
 </html>
